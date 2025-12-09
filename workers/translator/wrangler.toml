@@ -1,0 +1,10 @@
+name = "anime-actua-translator"
+main = "src/index.ts"
+compatibility_date = "2024-11-28"
+
+# Cloudflare Workers AI Binding
+[ai]
+binding = "AI"
+
+[vars]
+# No secrets needed for Cloudflare AI!

@@ -1,0 +1,102 @@
+
+# Enable Rewrite Engine
+RewriteEngine On
+
+# 301 Redirects
+Redirect 301 /en/terms-of-service/ /terms-of-use
+Redirect 301 /contactez-nous/ /contact
+Redirect 301 /authors/ /about
+Redirect 301 /scan-black-clover-327-vf/ /blog/black-clover-chapter 
+Redirect 301 /scan-black-clover-320-date-de-sortie/ /blog/black-clover-chapter
+Redirect 301 /one-piece-chapitre-1080/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1154/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1158/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1151-scan-one-piece/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1153/ /blog/one-piece-manga-chapter
+Redirect 301 /scan-one-piece-1154/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-streaming-vostfr/ /blog/one-piece-anime
+Redirect 301 /saison-2-de-one-piece/ /blog/one-piece-anime
+Redirect 301 /personnages-one-piece-populaires/ /blog/iconic-anime-characters
+Redirect 301 /one-piece-scan-1112-date/ /blog/manga-release-schedule
+Redirect 301 /one-piece-scan-1054-vf/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1051-vf/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-1051-manga-spoilers/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-1044-retarde-scans-bruts/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-chapitre-1010-date-sortie/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-episode-999-vostfr-date/ /blog/one-piece-anime
+Redirect 301 /one-piece-scan-1055-vf-spoilers/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1108-date-de-sortie/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-scan-1034-brut-manga-spoilers/ /blog/one-piece-manga-chapter
+Redirect 301 /one-piece-voyage-sur-laugh-tale/ /blog/one-piece-manga-chapter
+Redirect 301 /lire-one-piece-1019-spoilers-francais/ /blog/one-piece-manga-chapter
+Redirect 301 /en/blue-lock-chapter-318/ /blog/blue-lock-manga
+Redirect 301 /en/blue-lock-chapter-316/ /blog/blue-lock-manga
+Redirect 301 /en/is-blue-lock-manga-finished/ /blog/blue-lock-manga
+Redirect 301 /top-10-meilleurs-mangas-2023/ /blog/top-manga-of-all-time
+Redirect 301 /meilleurs-manhwa-daction/ /blog/best-action-anime
+Redirect 301 /fullmetal-alchemist-brotherhood-avis/ /blog/top-anime-of-all-time
+Redirect 301 /site-de-scans-manga/ /blog/read-manga-online
+Redirect 301 /lire-kingdom-scan-2025/ /blog/manga-release-schedule
+Redirect 301 /en/berserk-chapter-383/ /blog/manga-release-schedule
+Redirect 301 /the-apothecary-diaries-anime/ /blog/best-anime-2025
+Redirect 301 /en/kingdom-chapter-847/ /blog/manga-release-schedule
+Redirect 301 /sakamoto-days-chapitre-229/ /blog/manga-release-schedule
+Redirect 301 /en/pokemon-card-sleeves/ /products
+Redirect 301 /en/the-uzumaki-anime/ /blog/best-horror-anime
+Redirect 301 /en/jojolands-chapter-29/ /blog/manga-release-schedule
+Redirect 301 /en/webtoon-review-guide/ /blog
+Redirect 301 /en/meilleurs-animes-2025/ /blog/best-anime-2025
+Redirect 301 /en/top-10-action-manhwa/ /blog/best-action-anime
+Redirect 301 /combat-luffy-vs-kizaru-explication/ /blog/one-piece-manga-chapter
+Redirect 301 /blue-spring-ride-saison-2/ /blog/best-romance-anime
+Redirect 301 /top-10-anime-comme-mha/ /blog/anime-recommendations
+Redirect 301 /en/read-kagurabachi-chapter-92/ /blog/manga-release-schedule
+Redirect 301 /kenja-no-mago-saison-2/ /blog
+Redirect 301 /oshi-no-ko-combien-depisodes/ /blog/best-anime-2025
+Redirect 301 /en/best-historical-manhwa-2025/ /blog/best-manga-2025
+Redirect 301 /top-10-series-manhwa-daction/ /blog/best-action-anime
+Redirect 301 /meilleures-citations-de-madara-uchiha/ /blog/iconic-anime-characters
+Redirect 301 /en/sakamoto-days-chapter-229/ /blog/manga-release-schedule
+Redirect 301 /noragami-saison-3-date-sortie/ /blog
+Redirect 301 /en/10-best-fantasy-manhwa/ /blog/best-fantasy-anime
+Redirect 301 /en/one-piece-manga-quiz/ /blog
+Redirect 301 /one-piece-1154-date-de-sortie/ /blog/one-piece-manga-chapter
+Redirect 301 /10-meilleurs-anime-isekai-la-bas/ /blog/best-isekai-anime
+Redirect 301 /yashahime-princess-half-demon-saison-2/ /blog
+Redirect 301 /sortie-moriarty-the-patriot-saison-2/ /blog
+Redirect 301 /en/one-piece-chapter-1161-spoilers/ /blog/one-piece-manga-chapter
+Redirect 301 /en/tower-dungeon-chapter-20-release/ /blog/manga-release-schedule
+Redirect 301 /anime-bleach-revele-une-nouvelle-affiche/ /blog/best-anime-2025
+Redirect 301 /en/sousou-no-frieren-chapter-144/ /blog/manga-release-schedule
+Redirect 301 /news-anime-manga/new-anime-2026/ /blog/new-anime-2026
+Redirect 301 /ao-ashi-anime-serie-de-comics/ /blog/best-sports-anime
+Redirect 301 /en/the-apothecary-diaries-chapter-81/ /blog/best-anime-2025
+Redirect 301 /regarder-attaque-des-titans-dans-lordre/ /blog/attack-on-titan-watch-order
+Redirect 301 /en/oyasumi-punpun-148-release-date/ /blog/manga-release-schedule
+Redirect 301 /en/jujutsu-kaisen-modulo-chapter-2/ /blog/jujutsu-kaisen-chapter
+Redirect 301 /en/one-piece-1158-release-date/ /blog/one-piece-manga-chapter
+Redirect 301 /folklore-japonais-de-kimetsu-no-yaiba/ /blog
+Redirect 301 /en/ichi-the-witch-chapter-49/ /blog/manga-release-schedule
+Redirect 301 /anime-les-plus-attendus-de-2025/ /blog/best-anime-2025
+Redirect 301 /all-for-one-est-plus-puissant/ /blog/iconic-anime-characters
+Redirect 301 /my-hero-academia-309-scan-brut-date/ /blog/manga-release-schedule
+Redirect 301 /en/top-mystery-manhwa-you-must-read/ /blog/best-manga-2025
+Redirect 301 /under-ninja-anime-de-quoi-sagit-il/ /blog
+Redirect 301 /en/kaiju-no-8-chapter-130/ /blog/manga-release-schedule
+Redirect 301 /beastars-saison-3-date-de-sortie/ /blog
+Redirect 301 /en/one-piece-chapter-1157-spoilers/ /blog/one-piece-manga-chapter
+Redirect 301 /meilleurs-animes-de-tous-les-temps/ /blog/top-anime-of-all-time
+Redirect 301 /kemono-jihen-s2-date-de-sortie/ /blog
+Redirect 301 /en/overpowered-characters-in-action-manhwa/ /blog/strongest-anime-characters
+Redirect 301 /10-anime-similaires-a-jujutsu-kaisen/ /blog/anime-recommendations
+Redirect 301 /pourquoi-gojo-satoru-est-mieux-mort/ /blog/gojo-satoru
+Redirect 301 /en/tapas-platform-review/ /blog/read-manga-online
+
+<IfModule mod_headers.c>
+    Header set X-DNS-Prefetch-Control "on"
+    Header set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+    Header set X-XSS-Protection "1; mode=block"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set X-Content-Type-Options "nosniff"
+    Header set Referrer-Policy "origin-when-cross-origin"
+</IfModule>

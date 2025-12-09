@@ -1,0 +1,444 @@
+{
+    "redirects": [
+        {
+            "source": "/en/terms-of-service/",
+            "destination": "/terms-of-use",
+            "permanent": true
+        },
+        {
+            "source": "/contactez-nous/",
+            "destination": "/contact",
+            "permanent": true
+        },
+        {
+            "source": "/authors/",
+            "destination": "/about",
+            "permanent": true
+        },
+        {
+            "source": "/scan-black-clover-327-vf/",
+            "destination": "/blog/black-clover-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/scan-black-clover-320-date-de-sortie/",
+            "destination": "/blog/black-clover-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-chapitre-1080/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1154/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1158/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1151-scan-one-piece/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1153/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/scan-one-piece-1154/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-streaming-vostfr/",
+            "destination": "/blog/one-piece-anime",
+            "permanent": true
+        },
+        {
+            "source": "/saison-2-de-one-piece/",
+            "destination": "/blog/one-piece-anime",
+            "permanent": true
+        },
+        {
+            "source": "/personnages-one-piece-populaires/",
+            "destination": "/blog/iconic-anime-characters",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1112-date/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1054-vf/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1051-vf/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-1051-manga-spoilers/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-1044-retarde-scans-bruts/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-chapitre-1010-date-sortie/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-episode-999-vostfr-date/",
+            "destination": "/blog/one-piece-anime",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1055-vf-spoilers/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1108-date-de-sortie/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-scan-1034-brut-manga-spoilers/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-voyage-sur-laugh-tale/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/lire-one-piece-1019-spoilers-francais/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/en/blue-lock-chapter-318/",
+            "destination": "/blog/blue-lock-manga",
+            "permanent": true
+        },
+        {
+            "source": "/en/blue-lock-chapter-316/",
+            "destination": "/blog/blue-lock-manga",
+            "permanent": true
+        },
+        {
+            "source": "/en/is-blue-lock-manga-finished/",
+            "destination": "/blog/blue-lock-manga",
+            "permanent": true
+        },
+        {
+            "source": "/top-10-meilleurs-mangas-2023/",
+            "destination": "/blog/top-manga-of-all-time",
+            "permanent": true
+        },
+        {
+            "source": "/meilleurs-manhwa-daction/",
+            "destination": "/blog/best-action-anime",
+            "permanent": true
+        },
+        {
+            "source": "/fullmetal-alchemist-brotherhood-avis/",
+            "destination": "/blog/top-anime-of-all-time",
+            "permanent": true
+        },
+        {
+            "source": "/site-de-scans-manga/",
+            "destination": "/blog/read-manga-online",
+            "permanent": true
+        },
+        {
+            "source": "/lire-kingdom-scan-2025/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/en/berserk-chapter-383/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/the-apothecary-diaries-anime/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/en/kingdom-chapter-847/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/sakamoto-days-chapitre-229/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/en/pokemon-card-sleeves/",
+            "destination": "/products",
+            "permanent": true
+        },
+        {
+            "source": "/en/the-uzumaki-anime/",
+            "destination": "/blog/best-horror-anime",
+            "permanent": true
+        },
+        {
+            "source": "/en/jojolands-chapter-29/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/en/webtoon-review-guide/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/meilleurs-animes-2025/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/en/top-10-action-manhwa/",
+            "destination": "/blog/best-action-anime",
+            "permanent": true
+        },
+        {
+            "source": "/combat-luffy-vs-kizaru-explication/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/blue-spring-ride-saison-2/",
+            "destination": "/blog/best-romance-anime",
+            "permanent": true
+        },
+        {
+            "source": "/top-10-anime-comme-mha/",
+            "destination": "/blog/anime-recommendations",
+            "permanent": true
+        },
+        {
+            "source": "/en/read-kagurabachi-chapter-92/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/kenja-no-mago-saison-2/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/oshi-no-ko-combien-depisodes/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/en/best-historical-manhwa-2025/",
+            "destination": "/blog/best-manga-2025",
+            "permanent": true
+        },
+        {
+            "source": "/top-10-series-manhwa-daction/",
+            "destination": "/blog/best-action-anime",
+            "permanent": true
+        },
+        {
+            "source": "/meilleures-citations-de-madara-uchiha/",
+            "destination": "/blog/iconic-anime-characters",
+            "permanent": true
+        },
+        {
+            "source": "/en/sakamoto-days-chapter-229/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/noragami-saison-3-date-sortie/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/10-best-fantasy-manhwa/",
+            "destination": "/blog/best-fantasy-anime",
+            "permanent": true
+        },
+        {
+            "source": "/en/one-piece-manga-quiz/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/one-piece-1154-date-de-sortie/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/10-meilleurs-anime-isekai-la-bas/",
+            "destination": "/blog/best-isekai-anime",
+            "permanent": true
+        },
+        {
+            "source": "/yashahime-princess-half-demon-saison-2/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/sortie-moriarty-the-patriot-saison-2/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/one-piece-chapter-1161-spoilers/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/en/tower-dungeon-chapter-20-release/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/anime-bleach-revele-une-nouvelle-affiche/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/en/sousou-no-frieren-chapter-144/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/news-anime-manga/new-anime-2026/",
+            "destination": "/blog/new-anime-2026",
+            "permanent": true
+        },
+        {
+            "source": "/ao-ashi-anime-serie-de-comics/",
+            "destination": "/blog/best-sports-anime",
+            "permanent": true
+        },
+        {
+            "source": "/en/the-apothecary-diaries-chapter-81/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/regarder-attaque-des-titans-dans-lordre/",
+            "destination": "/blog/attack-on-titan-watch-order",
+            "permanent": true
+        },
+        {
+            "source": "/en/oyasumi-punpun-148-release-date/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/en/jujutsu-kaisen-modulo-chapter-2/",
+            "destination": "/blog/jujutsu-kaisen-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/en/one-piece-1158-release-date/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/folklore-japonais-de-kimetsu-no-yaiba/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/ichi-the-witch-chapter-49/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/anime-les-plus-attendus-de-2025/",
+            "destination": "/blog/best-anime-2025",
+            "permanent": true
+        },
+        {
+            "source": "/all-for-one-est-plus-puissant/",
+            "destination": "/blog/iconic-anime-characters",
+            "permanent": true
+        },
+        {
+            "source": "/my-hero-academia-309-scan-brut-date/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/en/top-mystery-manhwa-you-must-read/",
+            "destination": "/blog/best-manga-2025",
+            "permanent": true
+        },
+        {
+            "source": "/under-ninja-anime-de-quoi-sagit-il/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/kaiju-no-8-chapter-130/",
+            "destination": "/blog/manga-release-schedule",
+            "permanent": true
+        },
+        {
+            "source": "/beastars-saison-3-date-de-sortie/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/one-piece-chapter-1157-spoilers/",
+            "destination": "/blog/one-piece-manga-chapter",
+            "permanent": true
+        },
+        {
+            "source": "/meilleurs-animes-de-tous-les-temps/",
+            "destination": "/blog/top-anime-of-all-time",
+            "permanent": true
+        },
+        {
+            "source": "/kemono-jihen-s2-date-de-sortie/",
+            "destination": "/blog",
+            "permanent": true
+        },
+        {
+            "source": "/en/overpowered-characters-in-action-manhwa/",
+            "destination": "/blog/strongest-anime-characters",
+            "permanent": true
+        },
+        {
+            "source": "/10-anime-similaires-a-jujutsu-kaisen/",
+            "destination": "/blog/anime-recommendations",
+            "permanent": true
+        },
+        {
+            "source": "/pourquoi-gojo-satoru-est-mieux-mort/",
+            "destination": "/blog/gojo-satoru",
+            "permanent": true
+        },
+        {
+            "source": "/en/tapas-platform-review/",
+            "destination": "/blog/read-manga-online",
+            "permanent": true
+        }
+    ]
+}
